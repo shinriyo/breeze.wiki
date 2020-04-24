@@ -1,6 +1,9 @@
-# Fisher
-it uses Fisher.
+# command
+
+https://help.github.com/ja/github/collaborating-with-issues-and-pull-requests/checking-out-pull-requests-locally
 
 ```
-git fetch origin pull/25/head:abolish_ruby_server_dir
+git fetch origin pull/ID/head:BRANCHNAME
 ```
+
+ID is pullrequest name
