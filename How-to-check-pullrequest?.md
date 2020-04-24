@@ -10,5 +10,6 @@ git fetch origin pull/ID/head:BRANCHNAME
 
 # LGTM services
 
-http://lgtmoon.herokuapp.com/
-https://lgtm.fun/
+- http://lgtmoon.herokuapp.com/
+- https://lgtm.fun/
+- https://www.lgtm.app/
