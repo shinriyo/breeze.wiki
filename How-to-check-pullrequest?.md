@@ -6,4 +6,4 @@ https://help.github.com/ja/github/collaborating-with-issues-and-pull-requests/ch
 git fetch origin pull/ID/head:BRANCHNAME
 ```
 
-ID is pullrequest name
+`ID` is pullrequest name
