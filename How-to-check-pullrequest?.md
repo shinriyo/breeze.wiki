@@ -1,13 +1,6 @@
 # Fisher
 it uses Fisher.
 
-Try
 ```
-git clone https://github.com/shinriyo/breeze
-cd breeze
-fisher add .
+git fetch origin pull/25/head:abolish_ruby_server_dir
 ```
-
-# Installed Path
-
-`~/.config/fisher/github.com/shinriyo/breeze/`
