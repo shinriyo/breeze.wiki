@@ -6,7 +6,13 @@ https://help.github.com/ja/github/collaborating-with-issues-and-pull-requests/ch
 git fetch origin pull/ID/head:BRANCHNAME
 ```
 
-`ID` is pullrequest name
+`ID` is pull-request id number.
+if `#42` is just `42` without `#`.
+
+`head:` is fix.
+`BRANCHNAME` is branch name.
+if `bingocaller:simple-abbreviations`, remove github user name.
+So, `simple-abbreviations`.
 
 ## Example
 
