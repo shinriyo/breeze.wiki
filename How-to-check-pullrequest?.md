@@ -1,5 +1,9 @@
 # check out the command
 
+## Checkout
+
+* refer
+
 https://help.github.com/ja/github/collaborating-with-issues-and-pull-requests/checking-out-pull-requests-locally
 
 ```
@@ -13,6 +17,12 @@ if `#42` is just `42` without `#`.
 `BRANCHNAME` is branch name.
 if `bingocaller:simple-abbreviations`, remove github user name.
 So, `simple-abbreviations`.
+
+## And install.
+
+```
+fisher add .
+```
 
 ## Example
 
