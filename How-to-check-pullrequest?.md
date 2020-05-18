@@ -21,7 +21,7 @@ So, `simple-abbreviations`.
 ## And install.
 
 ```
-fisher rm breeze
+fisher rm shinriyo/breeze
 fisher add .
 ```
 
