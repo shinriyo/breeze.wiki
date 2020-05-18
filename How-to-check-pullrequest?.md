@@ -21,6 +21,7 @@ So, `simple-abbreviations`.
 ## And install.
 
 ```
+fisher rm breeze
 fisher add .
 ```
 
